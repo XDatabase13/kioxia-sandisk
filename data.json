@@ -2,7 +2,7 @@
   "_meta": {
     "schema_version": "1.0",
     "description": "キオクシア×サンディスク 予想PER比較。バッチが日次生成。",
-    "generated_at": "2026-11-29T07:30:55+09:00",
+    "generated_at": "2026-11-30T07:30:53+09:00",
     "overall_status": "complete",
     "_status_vocabulary": {
       "overall_status": "complete=両社PER算出成功 / partial=一方の株価がstaleまたはPERがnull / failed=両社株価取得不能（当日スキップ）",
@@ -3865,6 +3865,23 @@
     },
     {
       "date": "2026-11-29",
+      "kioxia": {
+        "price": 8450.0,
+        "eps_annualized": 3416.96,
+        "per": 2.47,
+        "eps_valid_from": "2026-11-02",
+        "eps_event": null
+      },
+      "sndk": {
+        "price": 94.395,
+        "eps_annualized": 28.0,
+        "per": 3.37,
+        "eps_valid_from": "2026-11-02",
+        "eps_event": null
+      }
+    },
+    {
+      "date": "2026-11-30",
       "kioxia": {
         "price": 8450.0,
         "eps_annualized": 3416.96,
